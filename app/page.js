@@ -47,6 +47,10 @@ const benefits = [
     body: "Discounts from the partner businesses listed in our directory.",
   },
   {
+    title: "Creative Awards vote",
+    body: "Members make up the academy of voters for our annual Creative Awards.",
+  },
+  {
     title: "Price locked in",
     body: "Your member price stays locked for as long as your membership stays active.",
     foundingOnly: true,
