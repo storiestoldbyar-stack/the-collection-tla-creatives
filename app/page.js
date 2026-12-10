@@ -61,8 +61,8 @@ const foundingOnlyBenefits = [
 
 const faqs = [
   {
-    q: "When does it open?",
-    a: "Applications open November 27, 2026. The waitlist hears first.",
+    q: "Is it open?",
+    a: "Yes. Applications are open now. Founding seats are limited to 12, so apply soon if you want one.",
   },
   {
     q: "Do I have to be in Fort Wayne?",
@@ -86,7 +86,7 @@ export default function HomePage() {
           <h1>The Collection</h1>
           <p className="hero__by">by TLA Creatives</p>
           <p className="hero__tagline">Credit where credit is due.</p>
-          <p className="hero__date">Applications open November 27, 2026.</p>
+          <p className="hero__date">Applications are open now.</p>
           <div className="hero__cta">
             <FoundingCTA className="btn btn--gold" />
           </div>
@@ -178,17 +178,9 @@ export default function HomePage() {
             </li>
           </ul>
 
-          <p className="founding-benefits-label">Every founding member gets</p>
-          <ul className="benefits">
-            {benefits.map((b) => (
-              <li className="benefit" key={b.title}>
-                <h3>{b.title}</h3>
-                <p>{b.body}</p>
-              </li>
-            ))}
-          </ul>
-
-          <p className="founding-benefits-label">Plus, founding members only</p>
+          <p className="founding-benefits-label">
+            Every member benefit above, plus these for founding members only
+          </p>
           <ul className="benefits">
             {foundingOnlyBenefits.map((b) => (
               <li className="benefit" key={b.title}>

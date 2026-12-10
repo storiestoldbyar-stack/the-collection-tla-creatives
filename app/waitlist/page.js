@@ -10,7 +10,7 @@ export default function WaitlistPage() {
       <div className="container form-page">
         <h1>Join the Waitlist</h1>
         <p className="form-page__sub">
-          Be first to hear when applications open on November 27.
+          Be first to hear about member events, offers and new openings.
         </p>
         <WaitlistForm />
       </div>

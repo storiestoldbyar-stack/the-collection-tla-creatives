@@ -53,7 +53,7 @@ export default function WaitlistForm() {
       <div className="form-success">
         <h2>You&apos;re on the list.</h2>
         <p>
-          Watch your inbox for the application link on November 27.
+          Watch your inbox. We&apos;ll be in touch soon.
         </p>
         <p>
           <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
