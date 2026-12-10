@@ -12,15 +12,10 @@ const COLLECTION_URL = "https://the-collection-tla-creatives.vercel.app";
 export default function ComingSoonPage() {
   return (
     <div className="tla-splash">
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Gloock&display=swap"
-        precedence="default"
-      />
 
       <section className="tla-splash__hero">
         <p className="tla-splash__wordmark">TLA Creatives</p>
-        <p className="label tla-splash__eyebrow">Launching December 2026 · Fort Wayne, Indiana</p>
+        <p className="label tla-splash__eyebrow">Launching December 2026 in Fort Wayne, Indiana</p>
         <h1 className="tla-splash__headline">Something is being made.</h1>
         <p className="tla-splash__intro">
           TLA Creatives is the creative team behind The Local Archive. We make
@@ -74,7 +69,7 @@ export default function ComingSoonPage() {
             <Image src="/brand/cedar-loft-studio-mark-espresso.png" alt="Cedar Loft Studio" width={540} height={364} />
           </li>
           <li>
-            <Image src="/brand/tc-monogram-espresso.png" alt="The Collection by TLA Creatives" width={1476} height={1037} />
+            <Image className="tla-splash__family-wide" src="/brand/the-collection-wordmark-espresso.png" alt="The Collection by TLA Creatives" width={1598} height={275} />
           </li>
         </ul>
       </section>
@@ -85,12 +80,12 @@ export default function ComingSoonPage() {
         </p>
         <p>
           <a href="mailto:hello@tlacreatives.com">hello@tlacreatives.com</a>
-          {" · "}
-          <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-            @TLAHQ
+          {" | "}
+          <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+            @tla.creatives
           </a>
         </p>
-        <p>TLA Creatives · 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>
+        <p>TLA Creatives, 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>
         <p>© 2026 TLA HQ LLC d/b/a TLA Creatives.</p>
       </footer>
     </div>

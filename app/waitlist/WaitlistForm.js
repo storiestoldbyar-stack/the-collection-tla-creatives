@@ -53,11 +53,11 @@ export default function WaitlistForm() {
       <div className="form-success">
         <h2>You&apos;re on the list.</h2>
         <p>
-          Watch your inbox for the application link on November 27.
+          Watch your inbox. We&apos;ll be in touch soon.
         </p>
         <p>
-          <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-            Follow @TLAHQ on Instagram
+          <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+            Follow @tla.creatives on Instagram
           </a>
         </p>
       </div>
@@ -70,8 +70,8 @@ export default function WaitlistForm() {
         <h2>You&apos;re already on the list.</h2>
         <p>We&apos;ll be in touch.</p>
         <p>
-          <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-            Follow @TLAHQ on Instagram
+          <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+            Follow @tla.creatives on Instagram
           </a>
         </p>
       </div>

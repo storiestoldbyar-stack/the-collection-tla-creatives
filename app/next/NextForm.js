@@ -61,7 +61,7 @@ export default function NextForm() {
         <ul className="benefits" style={{ marginTop: "2.5rem" }}>
           <li className="benefit">
             <h3>Apply for regular membership</h3>
-            <p>Applications open November 27, $600/year.</p>
+            <p>Regular membership is $600/year. Join the waitlist to hear when spots open.</p>
             <p>
               <Link href="/waitlist">Join the waitlist →</Link>
             </p>
@@ -80,8 +80,8 @@ export default function NextForm() {
             <h3>Follow along</h3>
             <p>Stay close to everything we're building.</p>
             <p>
-              <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-                @TLAHQ on Instagram →
+              <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+                @tla.creatives on Instagram →
               </a>
             </p>
           </li>
