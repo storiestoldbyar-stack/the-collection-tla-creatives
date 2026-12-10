@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   FoundingStatusProvider,
   FoundingCTA,
@@ -86,8 +87,15 @@ export default function HomePage() {
     <FoundingStatusProvider>
       <section className="hero">
         <div className="container">
-          <h1>The Collection</h1>
-          <p className="hero__by">by TLA Creatives</p>
+          <h1 className="hero__logo">
+            <Image
+              src="/brand/tc-monogram-espresso.png"
+              alt="The Collection by TLA Creatives"
+              width={1476}
+              height={1037}
+              priority
+            />
+          </h1>
           <p className="hero__tagline">Credit where credit is due.</p>
           <p className="hero__date">Applications are open now.</p>
           <div className="hero__cta">
