@@ -66,7 +66,7 @@ const benefits = [
 const faqs = [
   {
     q: "Is it open?",
-    a: "Yes. Applications are open now. Founding seats are limited to 12, so apply soon if you want one.",
+    a: "Yes. Applications are open now. The founding price is for our first 12 members, and regular membership is $600 a year.",
   },
   {
     q: "Do I have to be in Fort Wayne?",
@@ -78,7 +78,7 @@ const faqs = [
   },
   {
     q: "How are members chosen?",
-    a: "Every application is reviewed by our team. We're looking for working creatives with a body of work.",
+    a: "Every application is reviewed by our team, so brands know they're hiring verified professionals. You don't need a long list of credits. If you're newer and haven't worked with a team yet, apply anyway and show us your work.",
   },
 ];
 
@@ -125,14 +125,15 @@ export default function HomePage() {
           </p>
           <div className="lede">
             <p>
-              The Collection is a vetted network of working creatives in Fort Wayne. Brands hire
-              members through TLA Creatives, members are credited by name, and they are paid at
-              their full professional rate.
+              The Collection is a verified network of working creatives in Fort Wayne, in every
+              discipline and niche. Brands hire members through TLA Creatives, members are
+              credited by name, and they are paid at their full professional rate.
             </p>
             <p>
-              It&apos;s not a platform you scroll; it&apos;s a standard you meet. Every member
-              is reviewed before they&apos;re listed, and every brand engagement runs through
-              TLA Creatives so the work, the credit, and the pay all stay where they belong.
+              It&apos;s not a random hub of profiles; it&apos;s a standard brands can trust.
+              Every member is verified before they&apos;re listed, and every brand engagement
+              runs through TLA Creatives so the work, the credit, and the pay all stay where they
+              belong. The goal is simple: help creatives be seen, be hired, and thrive.
             </p>
           </div>
         </div>
@@ -143,11 +144,11 @@ export default function HomePage() {
       <section className="section">
         <div className="container" style={{ textAlign: "center" }}>
           <p className="label eyebrow">Who It&apos;s For</p>
-          <h2 style={{ fontSize: "1.4rem" }}>Seasoned creatives, every discipline</h2>
+          <h2 style={{ fontSize: "1.4rem" }}>Working creatives, every discipline</h2>
           <p className="lede">
-            The Collection is built for working creatives with a body of work, not beginners
-            riding a trend. If you show up, deliver, and already treat your craft like a
-            profession, this is for you.
+            The Collection is built for creatives who show up, deliver, and treat their craft
+            like a profession. Whether you have years of credits or you&apos;re ready for your
+            first team project, if you take your work seriously, we want to see it.
           </p>
           <ul className="disciplines">
             {disciplines.map((d) => (
@@ -167,7 +168,7 @@ export default function HomePage() {
           <ul className="benefits">
             {benefits.map((b) => (
               <li className="benefit" key={b.title}>
-                {b.foundingOnly && <p className="benefit__tag">Founding members only</p>}
+                {b.foundingOnly && <p className="benefit__tag">For founding members</p>}
                 <h3>{b.title}</h3>
                 <p>{b.body}</p>
               </li>
@@ -185,7 +186,7 @@ export default function HomePage() {
           <p>Regular price $600. Founding members save $100.</p>
 
           <ul className="founding-offer">
-            <li>12 founding seats only.</li>
+            <li>12 founding seats.</li>
             <li>
               A $50 down payment holds your seat. The remaining $450 is due January 1, or opt
               into a monthly payment plan we'll set up with you directly.
@@ -216,10 +217,10 @@ export default function HomePage() {
           <ul className="steps">
             <li className="step">
               <h3>Apply</h3>
-              <p>Submit your application and body of work for review.</p>
+              <p>Submit your application and your work for review.</p>
             </li>
             <li className="step">
-              <h3>Get Approved</h3>
+              <h3>Get Verified</h3>
               <p>Our team reviews every application for craft and consistency.</p>
             </li>
             <li className="step">
