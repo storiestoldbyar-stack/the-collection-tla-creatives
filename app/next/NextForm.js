@@ -61,7 +61,7 @@ export default function NextForm() {
         <ul className="benefits" style={{ marginTop: "2.5rem" }}>
           <li className="benefit">
             <h3>Apply for regular membership</h3>
-            <p>Regular membership is $600/year. Join the waitlist to hear when spots open.</p>
+            <p>Regular membership is $600 a year. Join the waitlist and we&apos;ll reach out when you can apply.</p>
             <p>
               <Link href="/waitlist">Join the waitlist →</Link>
             </p>

@@ -66,7 +66,7 @@ const benefits = [
 const faqs = [
   {
     q: "Is it open?",
-    a: "Yes. Applications are open now. Founding seats are limited to 12, so apply soon if you want one.",
+    a: "Yes. Applications are open now. The founding price is for our first 12 members, and regular membership is $600 a year.",
   },
   {
     q: "Do I have to be in Fort Wayne?",
@@ -77,8 +77,8 @@ const faqs = [
     a: "No. It's free, and you'll get the application link and the launch offer first.",
   },
   {
-    q: "How are members chosen?",
-    a: "Every application is reviewed by our team. We're looking for working creatives with a body of work.",
+    q: "What does verified mean?",
+    a: "Our team looks at every application and the work behind it, so brands know exactly who they're hiring and we can represent you well. It's about trust, not exclusivity. The Collection exists to help creatives in every discipline be seen and thrive.",
   },
 ];
 
@@ -125,14 +125,17 @@ export default function HomePage() {
           </p>
           <div className="lede">
             <p>
-              The Collection is a vetted network of working creatives in Fort Wayne. Brands hire
-              members through TLA Creatives, members are credited by name, and they are paid at
-              their full professional rate.
+              The Collection is a verified program for creatives in Fort Wayne, in every
+              discipline and every niche. It exists to help you be seen, be easy to find and
+              hire, be well served, and thrive in your craft. Brands hire members through TLA
+              Creatives, members are credited by name, and they are paid their full
+              professional rate.
             </p>
             <p>
-              It&apos;s not a platform you scroll; it&apos;s a standard you meet. Every member
-              is reviewed before they&apos;re listed, and every brand engagement runs through
-              TLA Creatives so the work, the credit, and the pay all stay where they belong.
+              Verified isn&apos;t about keeping people out. It means brands can trust who
+              they&apos;re hiring, and you can trust how you&apos;ll be treated. Every brand
+              engagement runs through TLA Creatives so the work, the credit, and the pay all stay
+              where they belong.
             </p>
           </div>
         </div>
@@ -143,11 +146,11 @@ export default function HomePage() {
       <section className="section">
         <div className="container" style={{ textAlign: "center" }}>
           <p className="label eyebrow">Who It&apos;s For</p>
-          <h2 style={{ fontSize: "1.4rem" }}>Seasoned creatives, every discipline</h2>
+          <h2 style={{ fontSize: "1.4rem" }}>Creatives in every discipline and niche</h2>
           <p className="lede">
-            The Collection is built for working creatives with a body of work, not beginners
-            riding a trend. If you show up, deliver, and already treat your craft like a
-            profession, this is for you.
+            If you make things and you&apos;re building a practice around your craft, The
+            Collection is built to help you grow. We want every kind of creative to have a
+            place where they&apos;re seen, supported, and paid well for their work.
           </p>
           <ul className="disciplines">
             {disciplines.map((d) => (
@@ -167,7 +170,7 @@ export default function HomePage() {
           <ul className="benefits">
             {benefits.map((b) => (
               <li className="benefit" key={b.title}>
-                {b.foundingOnly && <p className="benefit__tag">Founding members only</p>}
+                {b.foundingOnly && <p className="benefit__tag">For founding members</p>}
                 <h3>{b.title}</h3>
                 <p>{b.body}</p>
               </li>
@@ -185,14 +188,14 @@ export default function HomePage() {
           <p>Regular price $600. Founding members save $100.</p>
 
           <ul className="founding-offer">
-            <li>12 founding seats only.</li>
+            <li>The founding price is for our first 12 members.</li>
             <li>
               A $50 down payment holds your seat. The remaining $450 is due January 1, or opt
               into a monthly payment plan we'll set up with you directly.
             </li>
             <li>
-              Every applicant is still reviewed. If we don't approve you, your $50 is refunded
-              in full.
+              Every application goes through the same verification. If we can&apos;t verify you
+              this round, your $50 is refunded in full.
             </li>
           </ul>
 
@@ -216,11 +219,11 @@ export default function HomePage() {
           <ul className="steps">
             <li className="step">
               <h3>Apply</h3>
-              <p>Submit your application and body of work for review.</p>
+              <p>Share your application and your work.</p>
             </li>
             <li className="step">
-              <h3>Get Approved</h3>
-              <p>Our team reviews every application for craft and consistency.</p>
+              <h3>Get Verified</h3>
+              <p>Our team looks at your work so we can represent you well.</p>
             </li>
             <li className="step">
               <h3>Join</h3>

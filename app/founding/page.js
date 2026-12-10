@@ -27,8 +27,8 @@ export default async function FoundingPage() {
       <div className="container form-page">
         <h1>Claim a Founding Seat</h1>
         <p className="form-page__sub">
-          $50 holds your seat. You&apos;ll be reviewed like every applicant, and refunded in
-          full if we can&apos;t approve you.
+          $50 holds your seat. Every application goes through the same verification, and your
+          $50 is refunded in full if we can&apos;t verify you this round.
         </p>
         <FoundingForm />
       </div>

@@ -54,7 +54,7 @@ export function FoundingCTA({ className }) {
   const { isFull } = useFoundingStatus();
   // Optimistically link to /founding while we check — if seats actually
   // filled in the meantime, /founding itself redirects to /next.
-  const label = isFull ? "Get First Access" : "Claim a Founding Seat";
+  const label = isFull ? "Join the List" : "Claim a Founding Seat";
   const href = isFull ? "/next" : "/founding";
   return (
     <Link href={href} className={className}>
