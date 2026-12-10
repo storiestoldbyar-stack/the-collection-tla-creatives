@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
 export const metadata = {
   title: "The Collection by TLA Creatives",
   description:
-    "The Collection is TLA Creatives' membership for seasoned working creatives in Fort Wayne: photo, video, styling, hair and makeup, copy, design, modeling, performance, music and more. Credit where credit is due.",
+    "The Collection is TLA Creatives' membership for seasoned working creatives in Fort Wayne: photo, video, styling, hair and makeup, copy, design, modeling, performance, music and more. Credit the makers.",
 };
 
 export const viewport = {
