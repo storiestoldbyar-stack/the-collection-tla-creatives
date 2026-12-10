@@ -1,5 +1,6 @@
 import Image from "next/image";
 import InquiryForm from "./InquiryForm";
+import BuildNote from "../../components/BuildNote";
 
 export const metadata = {
   title: "TLA Creatives | Coming Soon",
@@ -73,6 +74,8 @@ export default function ComingSoonPage() {
           </li>
         </ul>
       </section>
+
+      <BuildNote />
 
       <footer className="tla-splash__footer">
         <p className="tla-splash__closing">
