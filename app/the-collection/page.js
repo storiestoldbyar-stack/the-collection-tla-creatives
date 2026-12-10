@@ -84,6 +84,13 @@ const faqs = [
 
 const spaceInUse = [
   {
+    src: "/photos/local-archive-spiral-staircase.jpg",
+    width: 2400,
+    height: 1602,
+    caption: "Open studio",
+    alt: "The open floor at The Local Archive in downtown Fort Wayne, with its rust-colored spiral staircase",
+  },
+  {
     src: "/photos/event-night.jpg",
     width: 800,
     height: 532,
@@ -96,13 +103,6 @@ const spaceInUse = [
     height: 800,
     caption: "Chef dinners",
     alt: "A chef plating salads in The Local Archive kitchen",
-  },
-  {
-    src: "/photos/event-shared-table.jpg",
-    width: 1600,
-    height: 1066,
-    caption: "Shared tables",
-    alt: "Hands reaching across a wooden table of burgers and fries during a shared meal",
   },
   {
     src: "/photos/event-lounge-guests.jpg",
@@ -137,16 +137,6 @@ export default function HomePage() {
 
       <section className="section section--tight">
         <div className="container">
-          <figure className="feature-photo">
-            <Image
-              src="/photos/local-archive-spiral-staircase.jpg"
-              alt="The open floor at The Local Archive in downtown Fort Wayne, with its rust-colored spiral staircase"
-              width={2400}
-              height={1602}
-              sizes="(max-width: 1100px) 100vw, 1100px"
-            />
-          </figure>
-
           <ul className="photo-row" aria-label="How creatives use The Local Archive">
             {spaceInUse.map((photo) => (
               <li key={photo.src}>
