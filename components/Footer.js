@@ -1,6 +1,9 @@
+import BuildNote from "./BuildNote";
+
 export default function Footer() {
   return (
     <footer className="site-footer">
+      <BuildNote />
       <div className="container">
         <p>TLA Creatives at The Local Archive, 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>
         <p>
