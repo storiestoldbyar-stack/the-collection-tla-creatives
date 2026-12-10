@@ -40,7 +40,7 @@ export default function ComingSoonPage() {
             width={1598}
             height={275}
           />
-          <p>A verified program helping creatives in every discipline be seen and thrive. Founding seats are open now.</p>
+          <p>A verified network of working creatives in every discipline. Founding seats are open now.</p>
           <a className="btn btn--outline" href={COLLECTION_URL}>
             See The Collection
           </a>

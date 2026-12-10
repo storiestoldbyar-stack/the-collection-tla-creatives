@@ -115,7 +115,7 @@ export default function FoundingForm() {
         <label htmlFor="agreedToTerms">
           I understand my $50 holds a seat, the $450 balance is due January 1 (or on a monthly
           payment plan we&apos;ll set up with you), and my $50 is refunded in full if my
-          application isn&apos;t verified.
+          application isn&apos;t approved.
         </label>
       </div>
 

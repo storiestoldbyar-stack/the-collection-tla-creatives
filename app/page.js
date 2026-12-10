@@ -77,8 +77,8 @@ const faqs = [
     a: "No. It's free, and you'll get the application link and the launch offer first.",
   },
   {
-    q: "What does verified mean?",
-    a: "Our team looks at every application and the work behind it, so brands know exactly who they're hiring and we can represent you well. It's about trust, not exclusivity. The Collection exists to help creatives in every discipline be seen and thrive.",
+    q: "How are members chosen?",
+    a: "Every application is reviewed by our team, so brands know they're hiring verified professionals. You don't need a long list of credits. If you're newer and haven't worked with a team yet, apply anyway and show us your work.",
   },
 ];
 
@@ -125,17 +125,15 @@ export default function HomePage() {
           </p>
           <div className="lede">
             <p>
-              The Collection is a verified program for creatives in Fort Wayne, in every
-              discipline and every niche. It exists to help you be seen, be easy to find and
-              hire, be well served, and thrive in your craft. Brands hire members through TLA
-              Creatives, members are credited by name, and they are paid their full
-              professional rate.
+              The Collection is a verified network of working creatives in Fort Wayne, in every
+              discipline and niche. Brands hire members through TLA Creatives, members are
+              credited by name, and they are paid at their full professional rate.
             </p>
             <p>
-              Verified isn&apos;t about keeping people out. It means brands can trust who
-              they&apos;re hiring, and you can trust how you&apos;ll be treated. Every brand
-              engagement runs through TLA Creatives so the work, the credit, and the pay all stay
-              where they belong.
+              It&apos;s not a random hub of profiles; it&apos;s a standard brands can trust.
+              Every member is verified before they&apos;re listed, and every brand engagement
+              runs through TLA Creatives so the work, the credit, and the pay all stay where they
+              belong. The goal is simple: help creatives be seen, be hired, and thrive.
             </p>
           </div>
         </div>
@@ -146,11 +144,11 @@ export default function HomePage() {
       <section className="section">
         <div className="container" style={{ textAlign: "center" }}>
           <p className="label eyebrow">Who It&apos;s For</p>
-          <h2 style={{ fontSize: "1.4rem" }}>Creatives in every discipline and niche</h2>
+          <h2 style={{ fontSize: "1.4rem" }}>Working creatives, every discipline</h2>
           <p className="lede">
-            If you make things and you&apos;re building a practice around your craft, The
-            Collection is built to help you grow. We want every kind of creative to have a
-            place where they&apos;re seen, supported, and paid well for their work.
+            The Collection is built for creatives who show up, deliver, and treat their craft
+            like a profession. Whether you have years of credits or you&apos;re ready for your
+            first team project, if you take your work seriously, we want to see it.
           </p>
           <ul className="disciplines">
             {disciplines.map((d) => (
@@ -188,14 +186,14 @@ export default function HomePage() {
           <p>Regular price $600. Founding members save $100.</p>
 
           <ul className="founding-offer">
-            <li>The founding price is for our first 12 members.</li>
+            <li>12 founding seats.</li>
             <li>
               A $50 down payment holds your seat. The remaining $450 is due January 1, or opt
               into a monthly payment plan we'll set up with you directly.
             </li>
             <li>
-              Every application goes through the same verification. If we can&apos;t verify you
-              this round, your $50 is refunded in full.
+              Every applicant is still reviewed. If we don't approve you, your $50 is refunded
+              in full.
             </li>
           </ul>
 
@@ -219,11 +217,11 @@ export default function HomePage() {
           <ul className="steps">
             <li className="step">
               <h3>Apply</h3>
-              <p>Share your application and your work.</p>
+              <p>Submit your application and your work for review.</p>
             </li>
             <li className="step">
               <h3>Get Verified</h3>
-              <p>Our team looks at your work so we can represent you well.</p>
+              <p>Our team reviews every application for craft and consistency.</p>
             </li>
             <li className="step">
               <h3>Join</h3>

@@ -8,11 +8,11 @@ export const metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: "The Collection by TLA Creatives",
   description:
-    "The Collection by TLA Creatives is a verified program that helps creatives in every discipline and niche get seen, hired, supported and paid in Fort Wayne: photo, video, styling, hair and makeup, copy, design, modeling, performance, music and more. Credit the makers.",
+    "The Collection by TLA Creatives is a verified network of working creatives in Fort Wayne, in every discipline and niche: photo, video, styling, hair and makeup, copy, design, modeling, performance, music and more. Credit the makers.",
   openGraph: {
     title: "The Collection by TLA Creatives",
     description:
-      "A verified program helping creatives in every discipline get seen, hired and supported. Applications are open now. Credit the makers.",
+      "A verified network of working creatives in Fort Wayne, in every discipline. Applications are open now. Credit the makers.",
     siteName: "The Collection by TLA Creatives",
     type: "website",
   },
@@ -20,7 +20,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "The Collection by TLA Creatives",
     description:
-      "A verified program helping creatives in every discipline get seen, hired and supported. Applications are open now.",
+      "A verified network of working creatives in Fort Wayne, in every discipline. Applications are open now.",
   },
 };
 
