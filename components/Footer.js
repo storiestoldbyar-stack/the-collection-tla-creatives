@@ -2,7 +2,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container">
-        <p>TLA Creatives · The Local Archive, 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>
+        <p>TLA Creatives at The Local Archive, 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>
         <p>
           Instagram{" "}
           <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
