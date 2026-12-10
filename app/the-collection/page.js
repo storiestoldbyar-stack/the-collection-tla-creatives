@@ -29,7 +29,7 @@ const benefits = [
   },
   {
     title: "Studio rate",
-    body: "Member studio rate of $75/hour at The Local Archive, with included studio time.",
+    body: "Member studio rate of $75/hour, with included studio time, in the back space at The Local Archive. (Cedar Loft Studio is a separate rental for private sessions.)",
   },
   {
     title: "Sound & lights",
