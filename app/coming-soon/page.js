@@ -12,11 +12,6 @@ const COLLECTION_URL = "https://the-collection-tla-creatives.vercel.app";
 export default function ComingSoonPage() {
   return (
     <div className="tla-splash">
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Gloock&display=swap"
-        precedence="default"
-      />
 
       <section className="tla-splash__hero">
         <p className="tla-splash__wordmark">TLA Creatives</p>
