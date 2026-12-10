@@ -1175,3 +1175,64 @@ body:has(.tla-splash) > .site-footer {
 .tla-splash__family img.tla-splash__family-wide {
   height: 3rem;
 }
+
+/* ---------- Privacy policy ---------- */
+
+.policy {
+  max-width: 44rem;
+}
+
+.policy h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.policy__lede {
+  font-size: 1.2rem;
+  border-left: 3px solid var(--color-gold);
+  padding-left: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.policy h2 {
+  font-size: 1.35rem;
+  text-transform: none;
+  margin: 2.25rem 0 0.75rem;
+}
+
+.policy ul {
+  padding-left: 1.25rem;
+  margin: 0 0 1.25em;
+}
+
+.policy li {
+  margin-bottom: 0.5rem;
+}
+
+.policy a {
+  color: var(--color-espresso);
+  text-decoration-color: var(--color-gold);
+  text-underline-offset: 3px;
+}
+
+.footer-links a + a::before {
+  content: "|";
+  display: inline-block;
+  margin: 0 0.6rem;
+  color: var(--color-gold);
+  text-decoration: none;
+}
+
+.tla-splash__family a {
+  display: block;
+  transition: opacity 150ms ease;
+}
+
+.tla-splash__family a:hover,
+.tla-splash__family a:focus-visible {
+  opacity: 0.7;
+}
+
+.tla-splash__card-logo-link {
+  display: inline-block;
+}
