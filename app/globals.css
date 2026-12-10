@@ -1013,3 +1013,12 @@ body:has(.tla-splash) > .site-footer {
   font-size: 1.35rem;
   margin-bottom: 1rem !important;
 }
+
+.benefit__tag {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  color: var(--color-gold);
+  margin: 0 0 0.5rem;
+}
