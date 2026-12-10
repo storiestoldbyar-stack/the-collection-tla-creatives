@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { getSeats } from "../../lib/sheetsClient";
+import { getSeats } from "../../../lib/sheetsClient";
 import FoundingForm from "./FoundingForm";
 
 export const metadata = {
@@ -19,7 +19,7 @@ export default async function FoundingPage() {
   }
 
   if (isFull) {
-    redirect("/next");
+    redirect("/the-collection/next");
   }
 
   return (

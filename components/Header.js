@@ -5,7 +5,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="site-header__inner">
-        <Link href="/" className="site-header__wordmark" aria-label="The Collection by TLA Creatives, home">
+        <Link href="/the-collection" className="site-header__wordmark" aria-label="The Collection by TLA Creatives, home">
           <Image
             src="/brand/the-collection-wordmark-espresso.png"
             alt="The Collection by TLA Creatives"
@@ -15,8 +15,9 @@ export default function Header() {
           />
         </Link>
         <nav className="site-header__nav" aria-label="Primary">
-          <Link href="/">The Collection</Link>
-          <Link href="/waitlist">Join the Waitlist</Link>
+          <a href="https://www.tlacreatives.com">TLA Creatives</a>
+          <Link href="/the-collection">The Collection</Link>
+          <Link href="/the-collection/waitlist">Join the Waitlist</Link>
         </nav>
       </div>
     </header>

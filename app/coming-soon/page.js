@@ -8,7 +8,7 @@ export const metadata = {
     "TLA Creatives is the creative team behind The Local Archive in Fort Wayne, Indiana: brands, websites, photo and video, and live experiences. Our full site is on its way. Tell us what you need and a real person will reply.",
 };
 
-const COLLECTION_URL = "https://the-collection-tla-creatives.vercel.app";
+const COLLECTION_URL = "/the-collection";
 
 export default function ComingSoonPage() {
   return (

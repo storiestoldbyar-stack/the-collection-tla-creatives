@@ -1236,3 +1236,14 @@ body:has(.tla-splash) > .site-footer {
 .tla-splash__card-logo-link {
   display: inline-block;
 }
+
+@media (max-width: 520px) {
+  .site-header__nav {
+    gap: 0.5rem 1.1rem;
+  }
+
+  .site-header__nav a {
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+  }
+}
