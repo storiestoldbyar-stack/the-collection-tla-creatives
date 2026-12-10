@@ -3,7 +3,7 @@ import { getSeats } from "../../lib/sheetsClient";
 import FoundingForm from "./FoundingForm";
 
 export const metadata = {
-  title: "Claim a Founding Seat — The Collection by TLA Creatives",
+  title: "Claim a Founding Seat | The Collection by TLA Creatives",
 };
 
 export const dynamic = "force-dynamic";

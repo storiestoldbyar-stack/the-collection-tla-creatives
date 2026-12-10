@@ -1,7 +1,7 @@
 import NextForm from "./NextForm";
 
 export const metadata = {
-  title: "Join the List — The Collection by TLA Creatives",
+  title: "Join the List | The Collection by TLA Creatives",
 };
 
 export default function NextPage() {

@@ -386,7 +386,7 @@ blockquote {
 }
 
 .founding-offer li::before {
-  content: "—";
+  content: "✦";
   position: absolute;
   left: 0;
   color: var(--color-gold);
