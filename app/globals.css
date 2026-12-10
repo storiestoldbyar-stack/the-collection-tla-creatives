@@ -119,7 +119,13 @@ blockquote {
   flex-wrap: wrap;
 }
 
+.site-header__wordmark img {
+  height: 2.6rem;
+  width: auto;
+}
+
 .site-header__wordmark {
+  display: block;
   font-family: var(--font-display);
   font-size: 1.1rem;
   letter-spacing: 0.12em;
@@ -216,6 +222,12 @@ blockquote {
 .hero h1 {
   font-size: 2.6rem;
   text-transform: uppercase;
+}
+
+.hero__logo img {
+  width: min(300px, 70vw);
+  height: auto;
+  margin: 0 auto;
 }
 
 .hero__by {
@@ -1010,4 +1022,38 @@ body:has(.tla-splash) > .site-footer {
   font-family: "Gloock", var(--font-display);
   font-size: 1.35rem;
   margin-bottom: 1rem !important;
+}
+
+.tla-splash__card-logo {
+  height: 3.25rem;
+  width: auto;
+  margin: 0 auto 1.25rem;
+}
+
+.tla-splash__family {
+  border-top: var(--rule);
+  padding: 3rem 1.5rem 3.5rem;
+  text-align: center;
+}
+
+.tla-splash__family .label {
+  color: var(--color-gold);
+  margin-bottom: 2rem;
+}
+
+.tla-splash__family ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: var(--max-width);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem 4rem;
+}
+
+.tla-splash__family img {
+  height: 4.5rem;
+  width: auto;
 }
