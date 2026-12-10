@@ -8,10 +8,10 @@ export default function NextPage() {
   return (
     <section className="section">
       <div className="container form-page">
-        <h1>You Just Missed The Founding Seats</h1>
+        <h1>The Founding Seats Are Filled</h1>
         <p className="form-page__sub">
-          Join the list and you&apos;ll hear first when spots open, along with every member
-          event and offer.
+          You can still be part of The Collection. Join the list and we&apos;ll reach out
+          about regular membership, along with every member event and offer.
         </p>
         <NextForm />
       </div>

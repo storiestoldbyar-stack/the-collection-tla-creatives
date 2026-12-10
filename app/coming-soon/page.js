@@ -42,7 +42,7 @@ export default function ComingSoonPage() {
               height={275}
             />
           </a>
-          <p>A vetted network for working creatives. Founding seats are open now.</p>
+          <p>A verified network of working creatives in every discipline. Founding seats are open now.</p>
           <a className="btn btn--outline" href={COLLECTION_URL}>
             See The Collection
           </a>
