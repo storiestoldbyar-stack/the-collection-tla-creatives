@@ -19,12 +19,12 @@ export default function ComingSoonPage() {
 
       <section className="tla-splash__hero">
         <p className="tla-splash__wordmark">TLA Creatives</p>
-        <p className="label tla-splash__eyebrow">Fort Wayne, Indiana</p>
+        <p className="label tla-splash__eyebrow">Launching December 2026 · Fort Wayne, Indiana</p>
         <h1 className="tla-splash__headline">Something is being made.</h1>
         <p className="tla-splash__intro">
           TLA Creatives is the creative team behind The Local Archive. We make
           brands, websites, photo and video, and live experiences for local
-          businesses, artists, and events. Our full site is on its way. Until
+          businesses, artists, and events. Our full site is almost here. Until
           then, tell us what you are dreaming up. A real person reads every
           message.
         </p>
