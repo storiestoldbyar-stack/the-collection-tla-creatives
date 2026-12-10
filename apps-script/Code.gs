@@ -84,6 +84,8 @@ function doPost(e) {
         return jsonOutput_(handleAdjustSeats_(body));
       case "mark_email_sent":
         return jsonOutput_(handleMarkEmailSent_(body));
+      case "inquiry":
+        return jsonOutput_(handleInquiry_(body));
       default:
         return jsonOutput_({ error: "Unknown action." });
     }
@@ -450,4 +452,59 @@ function handleList_(body) {
     adjustment: seats.adjustment,
     counts: seats.counts,
   };
+}
+
+// ---------- TLA Creatives inquiries (tlacreatives.com coming soon page) ----------
+
+var INQUIRY_SHEET_NAME = "Inquiries";
+var INQUIRY_COLUMNS = [
+  "createdAt",
+  "name",
+  "email",
+  "phone",
+  "services",
+  "timeline",
+  "message",
+  "status", // new | replied | booked | closed (update by hand)
+  "owner", // who on the team is replying
+];
+
+function getInquirySheet_() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName(INQUIRY_SHEET_NAME);
+  if (!sheet) {
+    sheet = ss.insertSheet(INQUIRY_SHEET_NAME);
+  }
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(INQUIRY_COLUMNS);
+  }
+  return sheet;
+}
+
+// Keeps a visitor's text from being read as a spreadsheet formula.
+function plainCell_(value) {
+  var text = String(value || "");
+  return /^[=+\-@]/.test(text) ? "'" + text : text;
+}
+
+function handleInquiry_(body) {
+  var lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    var sheet = getInquirySheet_();
+    sheet.appendRow([
+      body.createdAt || new Date().toISOString(),
+      plainCell_(body.name || ""),
+      plainCell_(body.email || ""),
+      plainCell_(body.phone || ""),
+      plainCell_((body.services || []).join(", ")),
+      plainCell_(body.timeline || ""),
+      plainCell_(body.message || ""),
+      "new",
+      "",
+    ]);
+    return { status: "ok" };
+  } finally {
+    lock.releaseLock();
+  }
 }
