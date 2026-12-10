@@ -106,9 +106,15 @@ export default function HomePage() {
 
       <section className="section section--tight">
         <div className="container">
-          <div className="photo-placeholder" style={{ minHeight: "320px" }}>
-            Photo coming soon
-          </div>
+          <figure className="feature-photo">
+            <Image
+              src="/photos/local-archive-spiral-staircase.jpg"
+              alt="The open floor at The Local Archive in downtown Fort Wayne, with its rust-colored spiral staircase"
+              width={2400}
+              height={1602}
+              sizes="(max-width: 1100px) 100vw, 1100px"
+            />
+          </figure>
         </div>
       </section>
 
