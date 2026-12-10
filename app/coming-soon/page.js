@@ -81,8 +81,8 @@ export default function ComingSoonPage() {
         <p>
           <a href="mailto:hello@tlacreatives.com">hello@tlacreatives.com</a>
           {" | "}
-          <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-            @TLAHQ
+          <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+            @tla.creatives
           </a>
         </p>
         <p>TLA Creatives, 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>

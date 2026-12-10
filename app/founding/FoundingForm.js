@@ -63,8 +63,8 @@ export default function FoundingForm() {
         <h2>You&apos;ve already applied.</h2>
         <p>We&apos;ll be in touch.</p>
         <p>
-          <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-            Follow @TLAHQ on Instagram
+          <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+            Follow @tla.creatives on Instagram
           </a>
         </p>
       </div>
