@@ -15,8 +15,8 @@ export default function BrightWinterPage() {
           </p>
           <p>
             Full details and sign-up are coming soon. Check back here, or follow{" "}
-            <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-              @TLAHQ
+            <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+              @tla.creatives
             </a>{" "}
             for updates.
           </p>

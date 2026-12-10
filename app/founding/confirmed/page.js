@@ -53,8 +53,8 @@ export default async function FoundingConfirmedPage({ searchParams }) {
             <h2>Your founding seat is held.</h2>
             <p>We&apos;ll review your application and email you within 3 business days.</p>
             <p>
-              <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-                Follow @TLAHQ on Instagram
+              <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+                Follow @tla.creatives on Instagram
               </a>
             </p>
           </div>

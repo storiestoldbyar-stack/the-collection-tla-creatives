@@ -80,8 +80,8 @@ export default function NextForm() {
             <h3>Follow along</h3>
             <p>Stay close to everything we're building.</p>
             <p>
-              <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
-                @TLAHQ on Instagram →
+              <a href="https://www.instagram.com/tla.creatives/" target="_blank" rel="noreferrer">
+                @tla.creatives on Instagram →
               </a>
             </p>
           </li>
