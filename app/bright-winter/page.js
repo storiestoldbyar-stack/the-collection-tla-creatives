@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Bright Winter by TLA Creatives — Feb 19, 2027",
+  title: "Bright Winter by TLA Creatives, Feb 19, 2027",
   description:
     "Five creative teams. Every sense. One night. A team competition at The Local Archive in Fort Wayne on Friday, February 19, 2027.",
 };
@@ -110,7 +110,7 @@ const dates = [
   { date: "Mon, Jan 25, 2027", what: "Concept and materials list due" },
   { date: "Mon, Feb 1, 2027", what: "Last day for a substitution" },
   { date: "Mon, Feb 8, 2027", what: "Progress check-in" },
-  { date: "Feb 15–18, 2027", what: "Tech days: one slot per team to program cues and run the set" },
+  { date: "Feb 15 to 18, 2027", what: "Tech days: one slot per team to program cues and run the set" },
   { date: "Fri, Feb 19, 2027", what: "Show night" },
 ];
 
