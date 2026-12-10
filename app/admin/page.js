@@ -155,7 +155,7 @@ export default function AdminPage() {
       <div className="admin-seats">
         <div>
           <p className="admin-seats__count">
-            {seats.seatsLeft === null ? "—" : seats.seatsLeft} of {seats.totalSeats} founding
+            {seats.seatsLeft === null ? "…" : seats.seatsLeft} of {seats.totalSeats} founding
             seats left
           </p>
           <p className="admin-seats__adjustment">
@@ -282,7 +282,7 @@ export default function AdminPage() {
                 <td>{row.cityState}</td>
                 <td>
                   {row.discipline === "Other" && row.disciplineOther
-                    ? `Other — ${row.disciplineOther}`
+                    ? `Other: ${row.disciplineOther}`
                     : row.discipline}
                 </td>
                 <td>{row.portfolioLink}</td>

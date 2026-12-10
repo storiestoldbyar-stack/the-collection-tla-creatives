@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Bright Winter — The Collection by TLA Creatives",
+  title: "Bright Winter | The Collection by TLA Creatives",
 };
 
 export default function BrightWinterPage() {
@@ -14,7 +14,7 @@ export default function BrightWinterPage() {
             team member gets a complimentary 1-month Collection trial.
           </p>
           <p>
-            Full details and sign-up are coming soon — check back here, or follow{" "}
+            Full details and sign-up are coming soon. Check back here, or follow{" "}
             <a href="https://instagram.com/tlahq" target="_blank" rel="noreferrer">
               @TLAHQ
             </a>{" "}

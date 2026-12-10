@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   FoundingStatusProvider,
   FoundingCTA,
@@ -83,8 +84,15 @@ export default function HomePage() {
     <FoundingStatusProvider>
       <section className="hero">
         <div className="container">
-          <h1>The Collection</h1>
-          <p className="hero__by">by TLA Creatives</p>
+          <h1 className="hero__logo">
+            <Image
+              src="/brand/tc-monogram-espresso.png"
+              alt="The Collection by TLA Creatives"
+              width={1476}
+              height={1037}
+              priority
+            />
+          </h1>
           <p className="hero__tagline">Credit where credit is due.</p>
           <p className="hero__date">Applications open November 27, 2026.</p>
           <div className="hero__cta">
@@ -113,7 +121,7 @@ export default function HomePage() {
               their full professional rate.
             </p>
             <p>
-              It&apos;s not a platform you scroll — it&apos;s a standard you meet. Every member
+              It&apos;s not a platform you scroll; it&apos;s a standard you meet. Every member
               is reviewed before they&apos;re listed, and every brand engagement runs through
               TLA Creatives so the work, the credit, and the pay all stay where they belong.
             </p>
@@ -128,7 +136,7 @@ export default function HomePage() {
           <p className="label eyebrow">Who It&apos;s For</p>
           <h2 style={{ fontSize: "1.4rem" }}>Seasoned creatives, every discipline</h2>
           <p className="lede">
-            The Collection is built for working creatives with a body of work — not beginners
+            The Collection is built for working creatives with a body of work, not beginners
             riding a trend. If you show up, deliver, and already treat your craft like a
             profession, this is for you.
           </p>
@@ -164,12 +172,12 @@ export default function HomePage() {
         <div className="container pricing">
           <p className="label eyebrow">Founding Members</p>
           <p className="pricing__amount">$500 for the first year</p>
-          <p>Regular price $600 — founding members save $100.</p>
+          <p>Regular price $600. Founding members save $100.</p>
 
           <ul className="founding-offer">
             <li>12 founding seats only.</li>
             <li>
-              A $50 down payment holds your seat. The remaining $450 is due January 1 — or opt
+              A $50 down payment holds your seat. The remaining $450 is due January 1, or opt
               into a monthly payment plan we'll set up with you directly.
             </li>
             <li>

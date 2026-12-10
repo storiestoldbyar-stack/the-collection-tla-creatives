@@ -1,3 +1,4 @@
+import Image from "next/image";
 import InquiryForm from "./InquiryForm";
 
 export const metadata = {
@@ -36,19 +37,46 @@ export default function ComingSoonPage() {
 
       <section className="tla-splash__links">
         <div className="tla-splash__link">
-          <p className="label">The Collection by TLA Creatives</p>
+          <Image
+            className="tla-splash__card-logo"
+            src="/brand/the-collection-wordmark-espresso.png"
+            alt="The Collection by TLA Creatives"
+            width={1598}
+            height={275}
+          />
           <p>A vetted network for working creatives. Founding seats are open now.</p>
           <a className="btn btn--outline" href={COLLECTION_URL}>
             See The Collection
           </a>
         </div>
         <div className="tla-splash__link">
-          <p className="label">The Local Archive</p>
+          <Image
+            className="tla-splash__card-logo"
+            src="/brand/the-local-archive-wordmark-espresso.png"
+            alt="The Local Archive"
+            width={1489}
+            height={400}
+          />
           <p>Our creative studio and event space in downtown Fort Wayne.</p>
           <a className="btn btn--outline" href="https://www.thelocalarchive.com">
             Visit thelocalarchive.com
           </a>
         </div>
+      </section>
+
+      <section className="tla-splash__family" aria-label="Our brands">
+        <p className="label">One creative house</p>
+        <ul>
+          <li>
+            <Image src="/brand/the-local-archive-wordmark-espresso.png" alt="The Local Archive" width={1489} height={400} />
+          </li>
+          <li>
+            <Image src="/brand/cedar-loft-studio-mark-espresso.png" alt="Cedar Loft Studio" width={540} height={364} />
+          </li>
+          <li>
+            <Image src="/brand/tc-monogram-espresso.png" alt="The Collection by TLA Creatives" width={1476} height={1037} />
+          </li>
+        </ul>
       </section>
 
       <footer className="tla-splash__footer">
