@@ -20,8 +20,8 @@ const disciplines = [
 
 const benefits = [
   {
-    title: "The Archive",
-    body: "Listed in The Archive, our member directory brands hire from.",
+    title: "Public directory",
+    body: "Listed in our public member directory, alongside our partner businesses, where brands find and hire you.",
   },
   {
     title: "Paid activations",
@@ -45,25 +45,28 @@ const benefits = [
   },
   {
     title: "Partner discounts",
-    body: "Discounts from partner businesses, with more announced at launch.",
+    body: "Discounts from the partner businesses listed in our directory.",
   },
-];
-
-const foundingOnlyBenefits = [
+  {
+    title: "Creative Awards vote",
+    body: "Members make up the academy of voters for our annual Creative Awards.",
+  },
   {
     title: "Price locked in",
     body: "Your member price stays locked for as long as your membership stays active.",
+    foundingOnly: true,
   },
   {
     title: "A real voice",
     body: "A real voice in The Collection's creative direction as one of the first 12.",
+    foundingOnly: true,
   },
 ];
 
 const faqs = [
   {
-    q: "When does it open?",
-    a: "Applications open November 27, 2026. The waitlist hears first.",
+    q: "Is it open?",
+    a: "Yes. Applications are open now. Founding seats are limited to 12, so apply soon if you want one.",
   },
   {
     q: "Do I have to be in Fort Wayne?",
@@ -94,7 +97,7 @@ export default function HomePage() {
             />
           </h1>
           <p className="hero__tagline">Credit the makers. Every story matters in the archive.</p>
-          <p className="hero__date">Applications open November 27, 2026.</p>
+          <p className="hero__date">Applications are open now.</p>
           <div className="hero__cta">
             <FoundingCTA className="btn btn--gold" />
           </div>
@@ -158,6 +161,7 @@ export default function HomePage() {
           <ul className="benefits">
             {benefits.map((b) => (
               <li className="benefit" key={b.title}>
+                {b.foundingOnly && <p className="benefit__tag">Founding members only</p>}
                 <h3>{b.title}</h3>
                 <p>{b.body}</p>
               </li>
@@ -184,26 +188,6 @@ export default function HomePage() {
               Every applicant is still reviewed. If we don't approve you, your $50 is refunded
               in full.
             </li>
-          </ul>
-
-          <p className="founding-benefits-label">Every founding member gets</p>
-          <ul className="benefits">
-            {benefits.map((b) => (
-              <li className="benefit" key={b.title}>
-                <h3>{b.title}</h3>
-                <p>{b.body}</p>
-              </li>
-            ))}
-          </ul>
-
-          <p className="founding-benefits-label">Plus, founding members only</p>
-          <ul className="benefits">
-            {foundingOnlyBenefits.map((b) => (
-              <li className="benefit" key={b.title}>
-                <h3>{b.title}</h3>
-                <p>{b.body}</p>
-              </li>
-            ))}
           </ul>
 
           <FoundingCounter />
@@ -234,7 +218,7 @@ export default function HomePage() {
             </li>
             <li className="step">
               <h3>Join</h3>
-              <p>Sign the member agreement and you&apos;re listed in The Archive.</p>
+              <p>Sign the member agreement and you&apos;re listed in our public member directory.</p>
             </li>
           </ul>
           <p className="steps-note">
