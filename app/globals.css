@@ -547,6 +547,22 @@ blockquote {
   text-decoration: underline;
 }
 
+/* ---------- Feature photo ---------- */
+
+.feature-photo {
+  margin: 0;
+  border: var(--rule);
+  overflow: hidden;
+}
+
+.feature-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
 /* ---------- Photo placeholder ---------- */
 
 .photo-placeholder {
