@@ -94,3 +94,15 @@ later with the same email, since that's a different, more committed action.
 - When seats hit 0, the site automatically switches every "Claim a Founding
   Seat" button to "Get First Access" (→ `/next`), and `/founding` itself
   redirects new visitors to `/next`.
+
+## TLA Creatives inquiries (tlacreatives.com)
+
+The coming soon page at tlacreatives.com sends inquiries with the `inquiry`
+action, which adds a row to a tab named **Inquiries** (created automatically).
+After pasting the updated `Code.gs`, go to **Deploy → Manage deployments →
+Edit (pencil) → Version: New version → Deploy**. The web app URL stays the
+same, so nothing changes in Vercel.
+
+Each inquiry is also emailed to `INQUIRY_TO` (defaults to
+hello@tlacreatives.com) with Reply-To set to the sender, and the sender gets
+an automatic "a real person will reply within 2 business days" note.
