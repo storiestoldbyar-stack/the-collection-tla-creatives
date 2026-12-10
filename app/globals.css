@@ -652,6 +652,46 @@ main > hr.rule {
   object-fit: cover;
 }
 
+/* ---------- Space in use photo row ---------- */
+
+.photo-row {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.photo-row figure {
+  margin: 0;
+}
+
+.photo-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: var(--rule);
+}
+
+.photo-row figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  color: var(--color-gold);
+}
+
+@media (max-width: 700px) {
+  .photo-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* ---------- Photo placeholder ---------- */
 
 .photo-placeholder {

@@ -82,6 +82,37 @@ const faqs = [
   },
 ];
 
+const spaceInUse = [
+  {
+    src: "/photos/event-night.jpg",
+    width: 800,
+    height: 532,
+    caption: "Live shows",
+    alt: "A performer at the mic under colored lights and a disco ball, with a crowd and a photographer at an event night at The Local Archive",
+  },
+  {
+    src: "/photos/event-chef-plating.jpg",
+    width: 532,
+    height: 800,
+    caption: "Chef dinners",
+    alt: "A chef plating salads in The Local Archive kitchen",
+  },
+  {
+    src: "/photos/event-shared-table.jpg",
+    width: 1600,
+    height: 1066,
+    caption: "Shared tables",
+    alt: "Hands reaching across a wooden table of burgers and fries during a shared meal",
+  },
+  {
+    src: "/photos/event-lounge-guests.jpg",
+    width: 600,
+    height: 800,
+    caption: "Gatherings",
+    alt: "Guests talking in The Local Archive lounge around a yellow couch",
+  },
+];
+
 export default function HomePage() {
   return (
     <FoundingStatusProvider>
@@ -115,6 +146,23 @@ export default function HomePage() {
               sizes="(max-width: 1100px) 100vw, 1100px"
             />
           </figure>
+
+          <ul className="photo-row" aria-label="How creatives use The Local Archive">
+            {spaceInUse.map((photo) => (
+              <li key={photo.src}>
+                <figure>
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={photo.width}
+                    height={photo.height}
+                    sizes="(max-width: 700px) 50vw, 270px"
+                  />
+                  <figcaption>{photo.caption}</figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
