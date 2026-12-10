@@ -3,7 +3,7 @@ import { getStripeClient } from "../../../lib/stripeClient";
 import { confirmFoundingPayment } from "../../../lib/foundingPayment";
 
 export const metadata = {
-  title: "Founding Seat Confirmed — The Collection by TLA Creatives",
+  title: "Founding Seat Confirmed | The Collection by TLA Creatives",
 };
 
 export const dynamic = "force-dynamic";

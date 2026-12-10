@@ -8,7 +8,7 @@ export const metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: "The Collection by TLA Creatives",
   description:
-    "The Collection is TLA Creatives' membership for seasoned working creatives in Fort Wayne — photo, video, styling, hair and makeup, copy, design, modeling, performance, music and more. Credit where credit is due.",
+    "The Collection is TLA Creatives' membership for seasoned working creatives in Fort Wayne: photo, video, styling, hair and makeup, copy, design, modeling, performance, music and more. Credit where credit is due.",
   openGraph: {
     title: "The Collection by TLA Creatives",
     description:

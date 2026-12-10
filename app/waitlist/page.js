@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Join the Waitlist — The Collection by TLA Creatives",
+  title: "Join the Waitlist | The Collection by TLA Creatives",
 };
 
 import WaitlistForm from "./WaitlistForm";

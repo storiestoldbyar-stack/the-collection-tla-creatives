@@ -374,9 +374,11 @@ blockquote {
 }
 
 .founding-offer li::before {
-  content: "—";
+  content: "◆";
   position: absolute;
   left: 0;
+  top: 0.55em;
+  font-size: 0.6rem;
   color: var(--color-gold);
 }
 
