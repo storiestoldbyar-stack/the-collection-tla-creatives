@@ -227,7 +227,7 @@ blockquote {
 }
 
 .hero__logo img {
-  width: min(300px, 70vw);
+  width: min(560px, 86vw);
   height: auto;
   margin: 0 auto;
 }
@@ -1069,4 +1069,8 @@ body:has(.tla-splash) > .site-footer {
 .tla-splash__family img {
   height: 4.5rem;
   width: auto;
+}
+
+.tla-splash__family img.tla-splash__family-wide {
+  height: 3rem;
 }

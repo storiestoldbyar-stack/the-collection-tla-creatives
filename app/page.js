@@ -89,14 +89,14 @@ export default function HomePage() {
         <div className="container">
           <h1 className="hero__logo">
             <Image
-              src="/brand/tc-monogram-espresso.png"
+              src="/brand/the-collection-wordmark-espresso.png"
               alt="The Collection by TLA Creatives"
-              width={1476}
-              height={1037}
+              width={1598}
+              height={275}
               priority
             />
           </h1>
-          <p className="hero__tagline">Credit where credit is due.</p>
+          <p className="hero__tagline">Credit the makers. Every story matters in the archive.</p>
           <p className="hero__date">Applications are open now.</p>
           <div className="hero__cta">
             <FoundingCTA className="btn btn--gold" />
