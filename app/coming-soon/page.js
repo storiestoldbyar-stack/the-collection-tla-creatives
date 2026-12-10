@@ -8,7 +8,7 @@ export const metadata = {
     "TLA Creatives is the creative team behind The Local Archive in Fort Wayne, Indiana: brands, websites, photo and video, and live experiences. Our full site is on its way. Tell us what you need and a real person will reply.",
 };
 
-const COLLECTION_URL = "https://the-collection-tla-creatives.vercel.app";
+const COLLECTION_URL = "/the-collection";
 
 export default function ComingSoonPage() {
   return (
@@ -33,26 +33,30 @@ export default function ComingSoonPage() {
 
       <section className="tla-splash__links">
         <div className="tla-splash__link">
-          <Image
-            className="tla-splash__card-logo"
-            src="/brand/the-collection-wordmark-espresso.png"
-            alt="The Collection by TLA Creatives"
-            width={1598}
-            height={275}
-          />
+          <a href={COLLECTION_URL} className="tla-splash__card-logo-link">
+            <Image
+              className="tla-splash__card-logo"
+              src="/brand/the-collection-wordmark-espresso.png"
+              alt="The Collection by TLA Creatives"
+              width={1598}
+              height={275}
+            />
+          </a>
           <p>A vetted network for working creatives. Founding seats are open now.</p>
           <a className="btn btn--outline" href={COLLECTION_URL}>
             See The Collection
           </a>
         </div>
         <div className="tla-splash__link">
-          <Image
-            className="tla-splash__card-logo"
-            src="/brand/the-local-archive-wordmark-espresso.png"
-            alt="The Local Archive"
-            width={1489}
-            height={400}
-          />
+          <a href="https://www.thelocalarchive.com" className="tla-splash__card-logo-link">
+            <Image
+              className="tla-splash__card-logo"
+              src="/brand/the-local-archive-wordmark-espresso.png"
+              alt="The Local Archive"
+              width={1489}
+              height={400}
+            />
+          </a>
           <p>Our creative studio and event space in downtown Fort Wayne.</p>
           <a className="btn btn--outline" href="https://www.thelocalarchive.com">
             Visit thelocalarchive.com
@@ -64,13 +68,19 @@ export default function ComingSoonPage() {
         <p className="label">One creative house</p>
         <ul>
           <li>
-            <Image src="/brand/the-local-archive-wordmark-espresso.png" alt="The Local Archive" width={1489} height={400} />
+            <a href="https://www.thelocalarchive.com" aria-label="Visit The Local Archive">
+              <Image src="/brand/the-local-archive-wordmark-espresso.png" alt="The Local Archive" width={1489} height={400} />
+            </a>
           </li>
           <li>
-            <Image src="/brand/cedar-loft-studio-mark-espresso.png" alt="Cedar Loft Studio" width={540} height={364} />
+            <a href="https://www.cedarloftstudio.com" aria-label="Visit Cedar Loft Studio">
+              <Image src="/brand/cedar-loft-studio-mark-espresso.png" alt="Cedar Loft Studio" width={540} height={364} />
+            </a>
           </li>
           <li>
-            <Image className="tla-splash__family-wide" src="/brand/the-collection-wordmark-espresso.png" alt="The Collection by TLA Creatives" width={1598} height={275} />
+            <a href={COLLECTION_URL} aria-label="Visit The Collection by TLA Creatives">
+              <Image className="tla-splash__family-wide" src="/brand/the-collection-wordmark-espresso.png" alt="The Collection by TLA Creatives" width={1598} height={275} />
+            </a>
           </li>
         </ul>
       </section>
@@ -90,6 +100,9 @@ export default function ComingSoonPage() {
         </p>
         <p>TLA Creatives, 118 W. Columbia St., Suite 201, Fort Wayne, IN</p>
         <p>© 2026 TLA HQ LLC d/b/a TLA Creatives.</p>
+        <p>
+          <a href="/privacy">Privacy Policy</a>
+        </p>
       </footer>
     </div>
   );

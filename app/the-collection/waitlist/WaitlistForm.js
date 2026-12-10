@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import ContactFields, { CONTACT_FIELDS_INITIAL_STATE } from "../../components/ContactFields";
+import ContactFields, { CONTACT_FIELDS_INITIAL_STATE } from "../../../components/ContactFields";
 
 const initialState = {
   ...CONTACT_FIELDS_INITIAL_STATE,

@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import ContactFields, { CONTACT_FIELDS_INITIAL_STATE } from "../../components/ContactFields";
-import { INTEREST_AREAS } from "../../lib/constants";
+import ContactFields, { CONTACT_FIELDS_INITIAL_STATE } from "../../../components/ContactFields";
+import { INTEREST_AREAS } from "../../../lib/constants";
 
 const initialState = {
   ...CONTACT_FIELDS_INITIAL_STATE,
@@ -63,7 +63,7 @@ export default function NextForm() {
             <h3>Apply for regular membership</h3>
             <p>Regular membership is $600/year. Join the waitlist to hear when spots open.</p>
             <p>
-              <Link href="/waitlist">Join the waitlist →</Link>
+              <Link href="/the-collection/waitlist">Join the waitlist →</Link>
             </p>
           </li>
           <li className="benefit">

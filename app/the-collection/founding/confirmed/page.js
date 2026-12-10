@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
-import { getStripeClient } from "../../../lib/stripeClient";
-import { confirmFoundingPayment } from "../../../lib/foundingPayment";
+import { getStripeClient } from "../../../../lib/stripeClient";
+import { confirmFoundingPayment } from "../../../../lib/foundingPayment";
 
 export const metadata = {
   title: "Founding Seat Confirmed | The Collection by TLA Creatives",
@@ -13,7 +13,7 @@ export default async function FoundingConfirmedPage({ searchParams }) {
   const sessionId = params?.session_id;
 
   if (!sessionId) {
-    redirect("/founding");
+    redirect("/the-collection/founding");
   }
 
   let session;

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import ContactFields, { CONTACT_FIELDS_INITIAL_STATE } from "../../components/ContactFields";
+import ContactFields, { CONTACT_FIELDS_INITIAL_STATE } from "../../../components/ContactFields";
 
 const initialState = {
   ...CONTACT_FIELDS_INITIAL_STATE,
@@ -35,7 +35,7 @@ export default function FoundingForm() {
       const data = await res.json();
 
       if (data.full) {
-        router.push("/next");
+        router.push("/the-collection/next");
         return;
       }
 

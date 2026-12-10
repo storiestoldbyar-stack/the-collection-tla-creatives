@@ -5,8 +5,8 @@ export const config = {
   matcher: ["/", "/admin/:path*", "/api/admin/:path*"],
 };
 
-// Hosts that show the TLA Creatives coming soon page at "/". Everything else
-// (The Collection pages, /admin, /api) still works on those hosts.
+// Hosts that show the TLA Creatives coming soon page at "/". The Collection
+// lives at /the-collection on every host; /admin and /api are unchanged.
 const SPLASH_HOSTS = new Set(["tlacreatives.com", "www.tlacreatives.com"]);
 
 export async function proxy(request) {
@@ -17,7 +17,8 @@ export async function proxy(request) {
     if (SPLASH_HOSTS.has(host)) {
       return NextResponse.rewrite(new URL("/coming-soon", request.url));
     }
-    return NextResponse.next();
+    // Any other host (the vercel.app address, previews) opens The Collection.
+    return NextResponse.redirect(new URL("/the-collection", request.url), 308);
   }
 
   const isPublic =

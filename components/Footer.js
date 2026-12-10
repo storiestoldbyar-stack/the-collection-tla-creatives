@@ -13,6 +13,9 @@ export default function Footer() {
           </a>
         </p>
         <p>© 2026 TLA HQ LLC d/b/a TLA Creatives.</p>
+        <p className="footer-links">
+          <a href="/privacy">Privacy Policy</a>
+        </p>
       </div>
     </footer>
   );

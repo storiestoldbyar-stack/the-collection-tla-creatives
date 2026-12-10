@@ -3,7 +3,7 @@ import {
   FoundingStatusProvider,
   FoundingCTA,
   FoundingCounter,
-} from "../components/FoundingStatus";
+} from "../../components/FoundingStatus";
 
 const disciplines = [
   "Photo",
